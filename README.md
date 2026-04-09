@@ -5,7 +5,7 @@
 ![Power%20BI](https://img.shields.io/badge/Power%20BI-Data%20Visualization-orange)
 ![Healthcare](https://img.shields.io/badge/Domain-Healthcare-success)
 
-This project demonstrates the design of an end-to-end data solution for analysing hospital readmissions. It simulates a modern data platform by ingesting, transforming, and structuring healthcare data into analytical datasets that support reporting, dashboarding, and predictive modelling.
+This project demonstrates the design of an end-to-end data solution for analysing hospital readmissions. It simulates a modern data platform by ingesting, transforming, and structuring healthcare data into analytical datasets that support reporting, dashboarding, and predictive modelling. This project simulates a real-world analytics pipeline, including data ingestion, transformation, validation and reporting.
 
 The solution combines data engineering workflows with analytical techniques to uncover key drivers of 30-day hospital readmissions.
 
